@@ -29,7 +29,7 @@ For improved robustness, the USB data lines are protected against electrostatic 
 
 ### Board Image
 
-[Picture of the PCB design in KiCAD](6gend-dbg-db-1.png)
+![Picture of the PCB design in KiCAD](6gend-dbg-db-1.png)
 
 ### Purpose
 
